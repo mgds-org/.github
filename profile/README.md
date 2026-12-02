@@ -2,6 +2,17 @@
 
 MGDS is a group of projects that will be useful for the Maxim Games Discord server and other Discord servers that will use them.
 
+## Naming
+
+MGDS project repositories follow the pattern `mgds<type>[_<purpose>]`. The `mgds` prefix marks the repository as part of MGDS, and the next letter identifies the component type:
+
+- `c` — core services, such as `mgdsc`.
+- `w` — web applications, such as `mgdsw`.
+- `b` — Discord bots, such as `mgdsb_role_chooser` and `mgdsb_minecraft_status`.
+- `l` — Crates/Libraries, such as `mgdsl_discord_roles`.
+
+The main core and web repositories use the short names `mgdsc` and `mgdsw`. More specific components add a suffix that describes what they do.
+
 ## Repositories
 
 - [`mgdsc`](https://github.com/mgds-org/mgdsc) — the core service. It exposes Minecraft server status, map metadata, and map downloads through an HTTP API.
