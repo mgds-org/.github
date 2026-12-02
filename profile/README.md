@@ -1,3 +1,5 @@
+![MGDS — Maxim Games Discord Server](mgds_logo_long.png)
+
 # Maxim Games Discord Server Organization
 
 MGDS is a group of projects that will be useful for the Maxim Games Discord server and other Discord servers that will use them.
