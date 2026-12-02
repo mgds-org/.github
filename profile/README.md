@@ -1,4 +1,5 @@
-![MGDS — Maxim Games Discord Server](mgds_logo_long.png)
+![MGDS — Maxim Games Discord Server](mgds_logo_long.png#gh-light-mode-only)
+![MGDS — Maxim Games Discord Server](mgds_logo_long_black.png#gh-dark-mode-only)
 
 # Maxim Games Discord Server Organization
 
