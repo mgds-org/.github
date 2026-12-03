@@ -22,6 +22,10 @@ The main core and web repositories use the short names `mgdsc` and `mgdsw`. More
 - [`mgdsb_role_chooser`](https://github.com/mgds-org/mgdsb_role_chooser) — a Discord bot that lets members add or remove game roles using buttons.
 - [`mgdsb_minecraft_status`](https://github.com/mgds-org/mgdsb_minecraft_status) A Discord bot for the Maxim Games Discord Server, intended to display Minecraft server status in a Discord channel.
 
+## Hugging Face
+
+[MGDS on Hugging Face](https://huggingface.co/mgds-org) is where we plan to publish lightweight AI models and related tools. The goal is to let MGDS and other communities run these models on their own hardware without relying on cloud APIs. One potential use is automatically tagging community guides.
+
 ## Planned projects
 
 - `mgdsw` — the website for browsing Minecraft maps and checking server status.
